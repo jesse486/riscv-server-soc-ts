@@ -97,13 +97,17 @@ val_memory_execute_tests(uint32_t num_hart, uint32_t *g_sw_view)
 #if defined(ENABLE_OOB) || defined(TARGET_EMULATION)
       status |= os_m001_entry(num_hart);
 #endif
-#ifndef TARGET_LINUX
+#if !defined(TARGET_LINUX) && !defined(__riscv)
       status |= os_m002_entry(num_hart);
       status |= os_m003_entry(num_hart);
 #endif
 #if defined(TARGET_LINUX) || defined(ENABLE_OOB) || defined(TARGET_EMULATION)
       status |= os_m004_entry(num_hart);
 #endif
+      status |= os_m005_entry(num_hart);
+      status |= os_m006_entry(num_hart);
+      status |= os_m007_entry(num_hart);
+      status |= os_m008_entry(num_hart);
 
   }
 

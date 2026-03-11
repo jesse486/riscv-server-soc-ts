@@ -46,5 +46,9 @@ uint32_t os_m001_entry(uint32_t num_hart);
 uint32_t os_m002_entry(uint32_t num_hart);
 uint32_t os_m003_entry(uint32_t num_hart);
 uint32_t os_m004_entry(uint32_t num_hart);
+uint32_t os_m005_entry(uint32_t num_hart);
+uint32_t os_m006_entry(uint32_t num_hart);
+uint32_t os_m007_entry(uint32_t num_hart);
+uint32_t os_m008_entry(uint32_t num_hart);
 
 #endif // __BSA_ACS_PERIPHERAL_H__
